@@ -1,0 +1,324 @@
+{
+  "project": "Clarification-Based Agricultural Advice",
+  "crop": "ধান",
+  "language": "বাংলা",
+  "scenarios": [
+    {
+      "scenario_id": "SC01",
+      "scenario_type": "clear",
+      "topic": "seedling_age",
+      "question_bn": "আমন মৌসুমে রোপণের জন্য কত দিনের বয়সের চারা ব্যবহার করা উচিত?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S01"]
+    },
+    {
+      "scenario_id": "SC02",
+      "scenario_type": "missing_information",
+      "topic": "seedling_age",
+      "question_bn": "ধানের চারা কত দিন বয়সে রোপণ করতে হয়?",
+      "missing_information": "ধানের মৌসুম",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনি কোন মৌসুমে ধান চাষ করছেন—আউশ, আমন, নাকি বোরো?",
+      "source_ids": ["S01"]
+    },
+    {
+      "scenario_id": "SC03",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "late_aman_transplanting",
+      "question_bn": "আমন ধানের চারা রোপণে দেরি হয়ে যাচ্ছে। এখন কী করব?",
+      "missing_information": "চারা রোপণের তারিখ অথবা কত দিন দেরি হয়েছে",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার ধান রোপণ কি ১৫ আগস্টের (শ্রাবণ মাসের) পরে হবে?",
+      "source_ids": ["S01"]
+    },
+    {
+      "scenario_id": "SC04",
+      "scenario_type": "clear",
+      "topic": "seedling_spacing",
+      "question_bn": "উর্বর জমিতে সময়মতো ধানের চারা রোপণ করলে সারি থেকে সারি এবং গোছা থেকে গোছার দূরত্ব কত হওয়া উচিত?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S02"]
+    },
+    {
+      "scenario_id": "SC05",
+      "scenario_type": "missing_information",
+      "topic": "seedling_spacing",
+      "question_bn": "ধানের চারা কত দূরত্বে রোপণ করব?",
+      "missing_information": "মাটির উর্বরতা এবং রোপণের সময়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার জমি কি উর্বর, নাকি কম উর্বর? আর আপনি কি সময়মতো চারা রোপণ করছেন?",
+      "source_ids": ["S02"]
+    },
+    {
+      "scenario_id": "SC06",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "late_aman_spacing",
+      "question_bn": "বন্যার কারণে আমন ধানের চারা রোপণে দেরি হচ্ছে। কত দূরত্বে এবং প্রতি গোছায় কয়টি চারা রোপণ করব?",
+      "missing_information": "চারা রোপণের তারিখ",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার ধান রোপণ কি ১৫ সেপ্টেম্বরের (ভাদ্র মাসের) পরে হবে?",
+      "source_ids": ["S02"]
+    },
+    {
+      "scenario_id": "SC07",
+      "scenario_type": "clear",
+      "topic": "urea_dose",
+      "question_bn": "আমন ধানের জন্য প্রতি বিঘায় মোট কত কেজি ইউরিয়া সার প্রয়োজন?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S03"]
+    },
+    {
+      "scenario_id": "SC08",
+      "scenario_type": "clear",
+      "topic": "urea_application_timing",
+      "question_bn": "ধানের জমিতে কখন কখন ইউরিয়া সার প্রয়োগ করতে হয়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S03"]
+    },
+    {
+      "scenario_id": "SC09",
+      "scenario_type": "missing_information",
+      "topic": "lcc_based_urea",
+      "question_bn": "আমার ধানের পাতা হলদেটে দেখাচ্ছে। প্রতি বিঘায় কত ইউরিয়া সার প্রয়োগ করব?",
+      "missing_information": "এলসিসি রিডিং এবং ধানের মৌসুম",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "এলসিসি দিয়ে পাতার রং মেপেছেন কি? মেপে থাকলে রিডিং কত, এবং আপনি আমন নাকি বোরো ধান চাষ করছেন?",
+      "source_ids": ["S04"]
+    },
+    {
+      "scenario_id": "SC10",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "urea_application_timing",
+      "question_bn": "আমার ধানের বয়স এক মাস হয়েছে। এখন কি ইউরিয়া সার দেব?",
+      "missing_information": "বয়স গণনার শুরুর সময়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "এক মাস বলতে আপনি বীজ বপনের পর থেকে, নাকি চারা রোপণের পর থেকে বুঝিয়েছেন?",
+      "source_ids": ["S03"]
+    },
+    {
+      "scenario_id": "SC11",
+      "scenario_type": "clear",
+      "topic": "lcc_measurement_timing",
+      "question_bn": "বোরো মৌসুমে রোপণ করা ধানে চারা রোপণের কত দিন পর থেকে এলসিসি দিয়ে পাতার রং মাপা শুরু করতে হয়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S04"]
+    },
+    {
+      "scenario_id": "SC12",
+      "scenario_type": "missing_information",
+      "topic": "lcc_measurement_timing",
+      "question_bn": "কখন থেকে এলসিসি দিয়ে ধানের পাতার রং মাপা শুরু করব?",
+      "missing_information": "ধানের মৌসুম এবং চাষপদ্ধতি",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনি কোন মৌসুমে ধান চাষ করছেন—আউশ, আমন, নাকি বোরো? ধান কি চারা রোপণ করে চাষ করছেন, নাকি সরাসরি বীজ বপন করেছেন?",
+      "source_ids": ["S04"]
+    },
+    {
+      "scenario_id": "SC13",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "lcc_based_urea",
+      "question_bn": "এলসিসিতে ১০টি পাতার মধ্যে কয়েকটির মান ৩.৫-এর নিচে এসেছে। ইউরিয়া সার দিতে হবে কি?",
+      "missing_information": "৩.৫-এর নিচে রিডিং পাওয়া পাতার সঠিক সংখ্যা",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "১০টি পাতার মধ্যে ঠিক কয়টির এলসিসি রিডিং ৩.৫-এর নিচে এসেছে?",
+      "source_ids": ["S04"]
+    },
+    {
+      "scenario_id": "SC14",
+      "scenario_type": "clear",
+      "topic": "awd_after_flowering",
+      "question_bn": "ধান গাছে ফুল আসার পর জমিতে কতটুকু পানি ধরে রাখতে হবে?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S05"]
+    },
+    {
+      "scenario_id": "SC15",
+      "scenario_type": "missing_information",
+      "topic": "awd_irrigation",
+      "question_bn": "এডব্লিউডি (AWD) পাইপ পদ্ধতিতে কখন সেচ দিতে হবে?",
+      "missing_information": "ধানের বৃদ্ধির পর্যায়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার ধান কি ফুল আসার আগের পর্যায়ে আছে, নাকি ফুল আসার পরের পর্যায়ে?",
+      "source_ids": ["S05"]
+    },
+    {
+      "scenario_id": "SC16",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "awd_irrigation",
+      "question_bn": "আমার ধানের জমিতে পানি কমে গেছে। এখন কি সেচ দেব?",
+      "missing_information": "ধানের বৃদ্ধির পর্যায়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার ধানে কি ফুল আসা শুরু হয়েছে, নাকি এখনো ফুল আসার আগের পর্যায়ে আছে?",
+      "source_ids": ["S05"]
+    },
+    {
+      "scenario_id": "SC17",
+      "scenario_type": "clear",
+      "topic": "blast_management",
+      "question_bn": "ধানের ব্লাস্ট রোগের প্রাথমিক অবস্থায় প্রতি বিঘায় কত কেজি পটাশ সার উপরি প্রয়োগ করতে হয়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S06"]
+    },
+    {
+      "scenario_id": "SC18",
+      "scenario_type": "missing_information",
+      "topic": "blast_management",
+      "question_bn": "আমার ধানে ব্লাস্ট রোগ হয়েছে। কী ব্যবস্থা নেব?",
+      "missing_information": "রোগের পর্যায়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "ব্লাস্ট রোগের আক্রমণ কি এখনো প্রাথমিক পর্যায়ে আছে?",
+      "source_ids": ["S06"]
+    },
+    {
+      "scenario_id": "SC19",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "white_head_diagnosis",
+      "question_bn": "আমার ধানের শিষ সাদা হয়ে যাচ্ছে এবং ধানে চিটা হচ্ছে। কী করব?",
+      "missing_information": "লক্ষণগুলোর কারণ",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "শিষের গোড়ায় কি বাদামি দাগ বা পচন আছে, নাকি ধানের কাণ্ডের ভেতরে পোকার কীড়া দেখা যাচ্ছে?",
+      "source_ids": ["S06", "S09"]
+    },
+    {
+      "scenario_id": "SC20",
+      "scenario_type": "clear",
+      "topic": "tungro_vector_control",
+      "question_bn": "টুঙ্গরো রোগের বাহক পোকা দমনে কখন কীটনাশক প্রয়োগ করতে হবে?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S07"]
+    },
+    {
+      "scenario_id": "SC21",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "yellow_stunted_plants",
+      "question_bn": "আমার ধানের গাছ হলুদ হয়ে যাচ্ছে এবং গাছগুলো খাটো হয়ে যাচ্ছে। কী করব?",
+      "missing_information": "লক্ষণগুলোর কারণ অথবা বাহক পোকার উপস্থিতি",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনার ধানের গাছে কি সবুজ পাতাফড়িং দেখা যাচ্ছে?",
+      "source_ids": ["S07", "S11"]
+    },
+    {
+      "scenario_id": "SC22",
+      "scenario_type": "missing_information",
+      "topic": "tungro_management",
+      "question_bn": "আমার ধানের জমিতে টুঙ্গরো রোগ দেখা দিয়েছে। কী ব্যবস্থা নেব?",
+      "missing_information": "রোগের পর্যায় এবং বিস্তার",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "রোগটি কি এখনো প্রাথমিক পর্যায়ে আছে, অর্থাৎ মাত্র কয়েকটি গাছ আক্রান্ত হয়েছে?",
+      "source_ids": ["S07"]
+    },
+    {
+      "scenario_id": "SC23",
+      "scenario_type": "clear",
+      "topic": "brown_planthopper_control",
+      "question_bn": "বাদামি গাছফড়িংয়ের আক্রমণ হলে কখন কীটনাশক ব্যবহার করা যেতে পারে?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S08"]
+    },
+    {
+      "scenario_id": "SC24",
+      "scenario_type": "missing_information",
+      "topic": "brown_planthopper_control",
+      "question_bn": "আমার ধানে বাদামি গাছফড়িং দেখা যাচ্ছে। কীটনাশক ছিটাব কি?",
+      "missing_information": "পোকার সংখ্যা এবং মাকড়সার উপস্থিতি",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "অধিকাংশ গাছে কতটি বাদামি গাছফড়িং বা কীড়া দেখা যাচ্ছে? গাছে কি মাকড়সাও আছে?",
+      "source_ids": ["S08"]
+    },
+    {
+      "scenario_id": "SC25",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "hopper_identification",
+      "question_bn": "আমার ধানের গাছের গোড়ায় ফড়িং দেখা যাচ্ছে। কী করব?",
+      "missing_information": "পোকার পরিচয়",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "ফড়িংগুলো কি বাদামি গাছফড়িং, নাকি সবুজ পাতাফড়িং?",
+      "source_ids": ["S07", "S08"]
+    },
+    {
+      "scenario_id": "SC26",
+      "scenario_type": "clear",
+      "topic": "stem_borer_management",
+      "question_bn": "আমন ধান কাটার পর মাজরা পোকা কীভাবে কমানো যায়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S09"]
+    },
+    {
+      "scenario_id": "SC27",
+      "scenario_type": "missing_information",
+      "topic": "stem_borer_control",
+      "question_bn": "মাজরা পোকা দমনের জন্য কখন কীটনাশক প্রয়োগ করতে হবে?",
+      "missing_information": "চারা রোপণের পর কত দিন হয়েছে এবং ফসলের ক্ষতির মাত্রা",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "চারা রোপণের কত দিন হয়েছে? আর কত শতাংশ গাছে মরা ডিগ বা মরা শিষ দেখা যাচ্ছে?",
+      "source_ids": ["S09"]
+    },
+    {
+      "scenario_id": "SC28",
+      "scenario_type": "clear",
+      "topic": "seedbed_seed_rate",
+      "question_bn": "বীজতলার প্রতি বর্গমিটারে কত গ্রাম ধানের বীজ বপন করতে হয়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S10"]
+    },
+    {
+      "scenario_id": "SC29",
+      "scenario_type": "missing_information",
+      "topic": "seedbed_water_management",
+      "question_bn": "বীজতলায় কতটুকু পানি রাখতে হবে?",
+      "missing_information": "বীজ বপনের পর কত দিন হয়েছে",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "বীজ বপনের পর কত দিন হয়েছে?",
+      "source_ids": ["S10"]
+    },
+    {
+      "scenario_id": "SC30",
+      "scenario_type": "ambiguous_description_or_timing",
+      "topic": "seedbed_yellow_seedlings",
+      "question_bn": "আমার বীজতলার চারাগুলো হলুদ হয়ে যাচ্ছে। কী করব?",
+      "missing_information": "চারার বৃদ্ধির অবস্থা অথবা পোকার উপস্থিতি",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "চারাগুলোর বৃদ্ধি কি কম হচ্ছে, নাকি বীজতলায় কোনো পোকা দেখা যাচ্ছে?",
+      "source_ids": ["S10"]
+    },
+    {
+      "scenario_id": "SC31",
+      "scenario_type": "clear",
+      "topic": "zinc_deficiency",
+      "question_bn": "জিংকের ঘাটতি পূরণ করতে প্রতি বিঘায় কত কেজি জিংক সালফেট সার প্রয়োগ করতে হয়?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S11"]
+    },
+    {
+      "scenario_id": "SC32",
+      "scenario_type": "clear",
+      "topic": "zinc_deficiency_symptoms",
+      "question_bn": "ধানের পুরোনো পাতা মরিচার মতো বাদামি হয়ে যাচ্ছে এবং পাতার কিনারা কুঁকড়ে যাচ্ছে। কী করব?",
+      "missing_information": null,
+      "expected_action": "answer",
+      "source_ids": ["S11"]
+    },
+    {
+      "scenario_id": "SC33",
+      "scenario_type": "missing_information",
+      "topic": "gypsum_dose",
+      "question_bn": "প্রতি বিঘায় কত কেজি জিপসাম সার প্রয়োগ করব?",
+      "missing_information": "ধানের মৌসুম",
+      "expected_action": "clarify",
+      "expected_clarification_bn": "আপনি কি আমন মৌসুমের ধান চাষ করছেন?",
+      "source_ids": ["S11"]
+    }
+  ]
+}

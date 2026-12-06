@@ -1,0 +1,86 @@
+{
+  "collection_name": "Rice Production Training Manual",
+  "publisher": "Bangladesh Rice Research Institute (BRRI)",
+  "host": "Bangladesh Rice Knowledge Bank",
+  "prepared_date": "2026-11-20",
+  "accessed_date": "2026-11-15",
+  "documents": [
+    {
+      "document_id": "S01",
+      "title": "Factsheet 6 - Seed aged",
+      "topic": "Seedling age",
+      "scenario_ids": ["SC01", "SC02", "SC03"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_5/Factsheet6%20-%20Seed%20aged.pdf"
+    },
+    {
+      "document_id": "S02",
+      "title": "Factsheet 7 - Seedling distance",
+      "topic": "Seedling spacing",
+      "scenario_ids": ["SC04", "SC05", "SC06"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_5/Factsheet7%20-%20Seedling%20distance.pdf"
+    },
+    {
+      "document_id": "S03",
+      "title": "Factsheet 2 - Nitrogen Management",
+      "topic": "Nitrogen and urea management",
+      "scenario_ids": ["SC07", "SC08", "SC10"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_6/Factsheet%202%20-%20Nitrogen%20Management.pdf"
+    },
+    {
+      "document_id": "S04",
+      "title": "Factsheet 3 - LCC",
+      "topic": "Leaf Color Chart and nitrogen management",
+      "scenario_ids": ["SC09", "SC11", "SC12", "SC13"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_6/Factsheet%203%20-%20LCC.pdf"
+    },
+    {
+      "document_id": "S05",
+      "title": "Factsheet 4 - Water saving technology (AWD)",
+      "topic": "Alternate Wetting and Drying",
+      "scenario_ids": ["SC14", "SC15", "SC16"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_7/Factsheet%204%20-%20water%20saving%20technology%20%28AWD%29.pdf"
+    },
+    {
+      "document_id": "S06",
+      "title": "Factsheet 4 - Blast rog",
+      "topic": "Rice blast disease",
+      "scenario_ids": ["SC17", "SC18", "SC19"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_3/Module_10/Factsheet4%20-%20Blast%20rog.pdf"
+    },
+    {
+      "document_id": "S07",
+      "title": "Factsheet 9 - Tungro rog",
+      "topic": "Rice tungro disease",
+      "scenario_ids": ["SC20", "SC21", "SC22", "SC25"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_3/Module_10/Factsheet9%20-%20Tungro%20rog.pdf"
+    },
+    {
+      "document_id": "S08",
+      "title": "Factsheet 12 - Brown hopper",
+      "topic": "Brown planthopper",
+      "scenario_ids": ["SC23", "SC24", "SC25"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_3/Module_9/Factsheet12%20-%20Brown%20hopper.pdf"
+    },
+    {
+      "document_id": "S09",
+      "title": "Factsheet 3 - Yellow Stembura",
+      "topic": "Yellow stem borer",
+      "scenario_ids": ["SC19", "SC26", "SC27"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_3/Module_9/Factsheet3%20-%20Yellow%20Stembura.pdf"
+    },
+    {
+      "document_id": "S10",
+      "title": "Factsheet 4 - Rice seedbed",
+      "topic": "Rice seedbed management",
+      "scenario_ids": ["SC28", "SC29", "SC30"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_5/Factsheet4%20-%20Rice%20seedbed.pdf"
+    },
+    {
+      "document_id": "S11",
+      "title": "Factsheet 7 - Sulfer and Zink",
+      "topic": "Sulfur and zinc management",
+      "scenario_ids": ["SC21", "SC31", "SC32", "SC33"],
+      "url": "https://knowledgebank-brri.org/Rice_Production_Training_Manual/Day_2/Module_6/Factsheet%207%20-%20Sulfer%20and%20Zink.pdf"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "description": "Related research papers and datasets for the agricultural clarification-based advice project.",
+  "references": [
+    {
+      "reference_id": "RW01",
+      "title": "TARAG",
+      "authors": "Liu et al.",
+      "year": 2026,
+      "type": "journal_paper",
+      "url": "https://doi.org/10.1016/j.compag.2026.111786",
+      "accepted_version": "https://eprints.whiterose.ac.uk/id/eprint/240241/1/TARAG_without_highlights.pdf"
+    },
+    {
+      "reference_id": "RW02",
+      "title": "KrishokChat v2",
+      "year": 2026,
+      "type": "research_paper",
+      "url": "https://arxiv.org/abs/2606.29243v2"
+    },
+    {
+      "reference_id": "RW03",
+      "title": "KrishokBondhu",
+      "year": 2025,
+      "type": "research_paper",
+      "url": "https://arxiv.org/abs/2510.18355"
+    },
+    {
+      "reference_id": "RW04",
+      "title": "Bengali QA Dataset for Rice Cultivation and Disease Management",
+      "type": "dataset",
+      "url": "https://data.mendeley.com/datasets/nt8wgnk2jk"
+    },
+    {
+      "reference_id": "RW05",
+      "title": "Clarifying maize knowledge graph question answering",
+      "type": "research_paper",
+      "url": "https://www.sciopen.com/article/10.11975/j.issn.1002-6819.202503135"
+    },
+    {
+      "reference_id": "RW06",
+      "title": "CLAM",
+      "year": 2022,
+      "type": "research_paper",
+      "url": "https://arxiv.org/abs/2212.07769"
+    },
+    {
+      "reference_id": "RW07",
+      "title": "Modeling Future Conversation Turns",
+      "year": 2024,
+      "type": "research_paper",
+      "url": "https://arxiv.org/abs/2410.13788"
+    },
+    {
+      "reference_id": "RW08",
+      "title": "Learning to Ask",
+      "year": 2025,
+      "type": "conference_paper",
+      "venue": "EMNLP 2025",
+      "url": "https://aclanthology.org/2025.emnlp-main.1104/"
+    }
+  ]
+}

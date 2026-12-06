@@ -1,0 +1,6 @@
+pymupdf
+pytesseract
+Pillow
+rank-bm25
+google-genai
+python-dotenv
