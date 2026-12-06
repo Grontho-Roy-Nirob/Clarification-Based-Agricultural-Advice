@@ -1,0 +1,794 @@
+[
+    {
+        "scenario_id": "SC01",
+        "question_bn": "আমন মৌসুমে রোপণের জন্য কত দিনের বয়সের চারা ব্যবহার করা উচিত?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে রোপণের জন্য ৩০-৩৫ দিন বয়সের চারা ব্যবহার করা উচিত। তবে উপযুক্ত বয়সের চারা না পাওয়া গেলে বা রোপণে দেরি (১৫ আগস্ট) হয়ে গেলে ৪০-৫০ দিন বয়সের চারা ঘন করে রোপণ করে এবং সঠিক পরিচর্যা করলে ফলন ঘাটতি কমানো সম্ভব।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আমন মৌসুমে রোপণের জন্য ৩০-৩৫ দিন বয়সের চারা ব্যবহার করা উচিত।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC02",
+        "question_bn": "ধানের চারা কত দিন বয়সে রোপণ করতে হয়?",
+        "interactive_system": {
+            "answer": "ধানের চারা রোপণের উপযুক্ত বয়স মৌসুমভেদে ভিন্ন হয়। আউশ মৌসুমে ২০-২৫ দিনের, আমন মৌসুমে ৩০-৩৫ দিনের এবং বোরো মৌসুমে ৪০-৪৫ দিনের চারা রোপণ করা উচিত। সঠিক বয়সের চারা রোপণ করলে কার্যকরী কুশির সংখ্যা বৃদ্ধি পায়, যা ফলন বাড়াতে সহায়তা করে। তবে আমনের ক্ষেত্রে উপযুক্ত বয়সের চারা না পাওয়া গেলে বা রোপণে দেরি হলে (১৫ আগস্টের পর), ৪০-৫০ দিন বয়সের চারা ঘন করে রোপণ করে সঠিক পরিচর্যা করলে ফলন ঘাটতি কমানো সম্ভব।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের চারা রোপণের উপযুক্ত বয়স মৌসুমভেদে ভিন্ন হয়। আউশ মৌসুমে ২০-২৫ দিনের, আমন মৌসুমে ৩০-৩৫ দিনের এবং বোরো মৌসুমে ৪০-৪৫ দিনের চারা রোপণ করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC03",
+        "question_bn": "আমন ধানের চারা রোপণে দেরি হয়ে যাচ্ছে। এখন কী করব?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে চারা রোপণে দেরি হয়ে গেলে (১৫ আগস্ট বা শ্রাবণ মাসের পর) ৪০-৫০ দিন বয়সী চারা ঘন করে রোপণ করুন। এছাড়া সঠিক পরিচর্যা নিশ্চিত করলে ফলনের ঘাটতি অনেকাংশে কমানো সম্ভব।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আমন মৌসুমে চারা রোপণে দেরি (১৫ আগস্ট বা শ্রাবণ মাসের পর) হয়ে গেলে, বেশি বয়সের চারা (৪০-৫০ দিন) ঘন করে রোপণ করুন। এছাড়া সঠিক পরিচর্যা নিশ্চিত করলে ফলনের ঘাটতি অনেকাংশে কমানো সম্ভব।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC04",
+        "question_bn": "উর্বর জমিতে সময়মতো ধানের চারা রোপণ করলে সারি থেকে সারি এবং গোছা থেকে গোছার দূরত্ব কত হওয়া উচিত?",
+        "interactive_system": {
+            "answer": "উর্বর জমিতে সময়মতো ধানের চারা রোপণ করলে সারি থেকে সারি ২০-২৫ সেন্টিমিটার (৮-১০ ইঞ্চি) এবং গোছা থেকে গোছা ১৫-২০ সেন্টিমিটার দূরত্বে রোপণ করা উচিত। তবে সময়মতো রোপণ করা হলে গাছে নতুন কুশি গজানোর সময় বেশি পাওয়া যায়, তাই দূরত্ব একটু বাড়িয়ে ২৫x২০ সেন্টিমিটার রাখা যেতে পারে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "উর্বর জমিতে সময়মতো ধানের চারা রোপণ করলে সারি থেকে সারি ২০-২৫ সেন্টিমিটার এবং গোছা থেকে গোছা ১৫-২০ সেন্টিমিটার দূরত্বে রোপণ করা উচিত।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC05",
+        "question_bn": "ধানের চারা কত দূরত্বে রোপণ করব?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে উর্বর জমিতে ধানের চারা রোপণের ক্ষেত্রে, চারা পাতলা করে অর্থাৎ ২৫x২০ সেন্টিমিটার দূরত্বে রোপণ করা উচিত। উর্বর জমিতে এভাবে পাতলা করে চারা লাগালে বীজের পরিমাণ কম লাগে, রোপণে শ্রমিকের সংখ্যা কম প্রয়োজন হয় এবং ভালো ফলন পাওয়া যায়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের চারা রোপণের দূরত্ব সাধারণত জাত, রোপণের সময়, চারার বয়স এবং মাটির উর্বরতার ওপর নির্ভর করে। সাধারণ নিয়ম অনুযায়ী, সারি থেকে সারি ২০-২৫ সেন্টিমিটার (৮-১০ ইঞ্চি) এবং গুছি থেকে গুছি ১৫-২০ সেন্টিমিটার দূরত্বে চারা রোপণ করতে হবে। তবে কিছু বিশেষ ক্ষেত্রে দূরত্ব পরিবর্তন করতে হয়: ১. উর্বর জমিতে পাতলা করে (২৫x২০ সেমি) এবং অনুর্বর জমিতে ঘন করে (২০x১৫ সেমি) চারা রোপণ করতে হবে। ২. হাওর এলাকায় জমি নিচু ও উর্বর হলে ৩০x২৫ সেন্টিমিটার দূরত্বে রোপণ করা যায়। ৩. সময়মতো রোপণ করলে দূরত্ব একটু বেশি (২৫x২০ সেমি) এবং রোপণে দেরি হলে দূরত্ব কমিয়ে (২০x১৫ সেমি) দিতে হবে। ৪. আগাছা দমনের জন্য উইডার ব্যবহার করলে সারি থেকে সারি ২৫ সেন্টিমিটার দূরত্ব রাখতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC06",
+        "question_bn": "বন্যার কারণে আমন ধানের চারা রোপণে দেরি হচ্ছে। কত দূরত্বে এবং প্রতি গোছায় কয়টি চারা রোপণ করব?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে বন্যা বা অন্য কোনো কারণে চারা রোপণে দেরি হলে (১৫ সেপ্টেম্বরের মধ্যে), চারা রোপণের দূরত্ব কমিয়ে ১৫x১৫ সেন্টিমিটার অথবা ২০x১০ সেন্টিমিটার রাখতে হবে। এছাড়া, প্রতি গোছায় চারার সংখ্যা বাড়িয়ে ৫-৭টি করে রোপণ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আমন মৌসুমে বন্যা বা অন্য কোনো কারণে চারা রোপণে দেরি হলে, চারা রোপণের দূরত্ব কমিয়ে ১৫×১৫ সেন্টিমিটার বা ২০×১০ সেন্টিমিটার করতে হবে এবং প্রতি গোছায় ৫-৭টি চারা রোপণ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC07",
+        "question_bn": "আমন ধানের জন্য প্রতি বিঘায় মোট কত কেজি ইউরিয়া সার প্রয়োজন?",
+        "interactive_system": {
+            "answer": "আমন ধানের জন্য সাধারণত বিঘাপ্রতি মোট ২১ কেজি ইউরিয়া সার প্রয়োজন। এর মধ্যে জমি তৈরির সময় ৭ কেজি, ধান রোপণের ২৫-৩০ দিন পর ৭ কেজি এবং কাইচ থোরের সময় ৭ কেজি ইউরিয়া সার প্রয়োগ করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "সাধারণত আমন ধানে বিঘাপ্রতি ২১ কেজি ইউরিয়া সার প্রয়োজন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC08",
+        "question_bn": "ধানের জমিতে কখন কখন ইউরিয়া সার প্রয়োগ করতে হয়?",
+        "interactive_system": {
+            "answer": "ধানের জমিতে ইউরিয়া সার প্রয়োগের নিয়মাবলী নিচে দেওয়া হলো:\n\n১. সাধারণ নিয়ম: জমি তৈরির সময় বিঘাপ্রতি ৭ কেজি ইউরিয়া সার প্রয়োগ করতে হয়। এরপর ধান রোপণের ২৫-৩০ দিন পর ৭ কেজি এবং কাইচ থোরের সময় আরও ৭ কেজি ইউরিয়া সার প্রয়োগ করা প্রয়োজন।\n\n২. মৌসুমভিত্তিক পরিমাণ: সাধারণত আমন ও আউশ ধানে বিঘাপ্রতি মোট ২১ কেজি এবং বোরো ধানে বিঘাপ্রতি মোট ৩০ কেজি ইউরিয়া সার দিতে হয়।\n\n৩. লিফ কালার চার্ট (এলসিসি) পদ্ধতি: এলসিসি ব্যবহার করলে ধানের পাতার রঙ মেপে সারের প্রয়োজনীয়তা নির্ধারণ করা যায়। এলসিসি-র মান ৩.৫ এর কম হলে বোরো মৌসুমে প্রতিবারে ৯ কেজি এবং আমন মৌসুমে ৭.৫ কেজি ইউরিয়া সার উপরি প্রয়োগ করতে হয়। এলসিসি ব্যবহারের ক্ষেত্রে চারা রোপণের ২১ দিন (বোরো) বা ১৫ দিন (আমন) পর থেকে ১০ দিন অন্তর অন্তর থোর অবস্থা পর্যন্ত পাতার রঙ মাপতে হয়।\n\nসূত্র: S03_nitrogen_management_P1_C1, S04_lcc_P1_C1",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের জমিতে ইউরিয়া সার প্রয়োগের নিয়ম হলো: জমি তৈরির সময় বিঘাপ্রতি ৭ কেজি ইউরিয়া প্রয়োগ করতে হবে। এরপর ধান রোপণের ২৫-৩০ দিন পর ৭ কেজি এবং কাইচ থোরের সময় ৭ কেজি ইউরিয়া সার প্রয়োগ করা প্রয়োজন। এছাড়া লিফ কালার চার্ট (এলসিসি) ব্যবহার করে ধানের পাতার রঙের ওপর ভিত্তি করে সঠিক সময়ে ইউরিয়া উপরি প্রয়োগ করা সবচেয়ে ভালো।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC09",
+        "question_bn": "আমার ধানের পাতা হলদেটে দেখাচ্ছে। প্রতি বিঘায় কত ইউরিয়া সার প্রয়োগ করব?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে সাধারণত বিঘাপ্রতি ২১ কেজি ইউরিয়া সার প্রয়োগ করতে হয়। এর মধ্যে জমি তৈরির সময় ৭ কেজি, ধান রোপণের ২৫-৩০ দিন পর ৭ কেজি এবং কাইচ থোরের সময় ৭ কেজি ইউরিয়া সার প্রয়োগ করা প্রয়োজন। তবে ধানের পাতার রঙ হলদেটে হওয়ার কারণ দস্তা বা গন্ধকের অভাবও হতে পারে। দস্তার অভাব হলে কচি পাতা বাদে সম্পূর্ণ গাছ হালকা হলদে হয়ে যায় এবং কুশির সংখ্যা কমে যায়। এক্ষেত্রে জমি থেকে পানি বের করে শুকিয়ে নিয়ে ইউরিয়া উপরিপ্রয়োগ করা কার্যকর। সঠিক ইউরিয়া প্রয়োগের জন্য লিফ কালার চার্ট (এলসিসি) ব্যবহার করা উত্তম; এলসিসি-র মান ৩.৫-এর কম হলে প্রতিবারে ৭.৫ কেজি ইউরিয়া প্রয়োগ করতে পারেন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "সাধারণত আমন ও আউশ ধানে বিঘাপ্রতি ২১ কেজি এবং বোরো ধানে বিঘাপ্রতি ৩০ কেজি ইউরিয়া সার প্রয়োগ করতে হয়। তবে লিফ কালার চার্ট (এলসিসি) ব্যবহার করে পাতার রঙ মেপে সার প্রয়োগ করা সবচেয়ে ভালো। এলসিসি-র মান ৩.৫ এর কম হলে বোরো মৌসুমে প্রতিবারে ৯ কেজি এবং আমন মৌসুমে ৭.৫ কেজি ইউরিয়া সার প্রয়োগ করতে হবে। এছাড়া দস্তার অভাব হলেও পাতা হলদে হতে পারে, সেক্ষেত্রে দস্তা সার প্রয়োগের প্রয়োজন হতে পারে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC10",
+        "question_bn": "আমার ধানের বয়স এক মাস হয়েছে। এখন কি ইউরিয়া সার দেব?",
+        "interactive_system": {
+            "answer": "আমন মৌসুমে ধান রোপণের ২৫-৩০ দিন পর বিঘাপ্রতি ৭ কেজি ইউরিয়া সার প্রয়োগ করা প্রয়োজন। তবে লিফ কালার চার্ট (এলসিসি) ব্যবহার করে ধানের পাতার রঙ পরীক্ষা করে সার প্রয়োগ করা সবচেয়ে ভালো। এলসিসি ব্যবহার করলে ধানের পাতার রঙ ৩.৫ এর কম হলে প্রতিবারে ৭.৫ কেজি ইউরিয়া সার প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "হ্যাঁ, ধান রোপণের ২৫-৩০ দিন পর বিঘাপ্রতি ৭ কেজি ইউরিয়া সার প্রয়োগ করা প্রয়োজন। তবে লিফ কালার চার্ট (এলসিসি) ব্যবহার করে ইউরিয়া উপরি প্রয়োগ করা সবচেয়ে ভালো। এলসিসি ব্যবহার করলে ধানের পাতার রঙ মেপে সঠিক পরিমাণে সার প্রয়োগ করা যায়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC11",
+        "question_bn": "বোরো মৌসুমে রোপণ করা ধানে চারা রোপণের কত দিন পর থেকে এলসিসি দিয়ে পাতার রং মাপা শুরু করতে হয়?",
+        "interactive_system": {
+            "answer": "বোরো মৌসুমে চারা রোপণের ২১ দিন পর থেকে এলসিসি (LCC) দিয়ে ধানের পাতার রঙ মাপা শুরু করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "বোরো মৌসুমে চারা রোপণের ২১ দিন পর থেকে এলসিসি (LCC) দিয়ে ধানের পাতার রঙ মাপা শুরু করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC12",
+        "question_bn": "কখন থেকে এলসিসি দিয়ে ধানের পাতার রং মাপা শুরু করব?",
+        "interactive_system": {
+            "answer": "বোরো মৌসুমে চারা রোপণের ২১ দিন পর এবং রোপা আমন মৌসুমে ১৫ দিন পর থেকে এলসিসি (LCC) দিয়ে ধানের পাতার রঙ মাপা শুরু করতে হবে। যদি কাদাময় জমিতে সরাসরি বীজ বপন করা হয়, তবে বোরো মৌসুমে বপনের ২৫ দিন এবং আমন মৌসুমে ১৫ দিন পর থেকে মাপ নেওয়া শুরু করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "বোরো মৌসুমে চারা রোপণের ২১ দিন পর এবং রোপা আমন মৌসুমে ১৫ দিন পর থেকে এলসিসি (LCC) দিয়ে ধানের পাতার রঙ মাপা শুরু করতে হবে। এছাড়া কাদাময় জমিতে সরাসরি বীজ বপন করলে বোরো মৌসুমে বপনের ২৫ দিন এবং আমন মৌসুমে ১৫ দিন পর থেকে মাপ নেওয়া শুরু করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC13",
+        "question_bn": "এলসিসিতে ১০টি পাতার মধ্যে কয়েকটির মান ৩.৫-এর নিচে এসেছে। ইউরিয়া সার দিতে হবে কি?",
+        "interactive_system": {
+            "answer": "আপনার রোপা ধানের জমিতে ১০টি পাতার মধ্যে ৪টির মান ৩.৫-এর নিচে এসেছে। এলসিসি (LCC) ব্যবহারের নিয়ম অনুযায়ী, রোপা ধানে ১০টি মানের মধ্যে ৬টি বা তার বেশি মান ৩.৫-এর নিচে হলে ইউরিয়া সার উপরিপ্রয়োগ করতে হয়। যেহেতু আপনার ক্ষেত্রে ৪টি পাতার মান ৩.৫-এর নিচে, তাই এই মুহূর্তে ইউরিয়া সার প্রয়োগের প্রয়োজন নেই। আপনি ১০ দিন পর পুনরায় এলসিসি দিয়ে পাতার রঙ মেপে দেখুন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "হ্যাঁ, ইউরিয়া সার দিতে হবে। এলসিসি (LCC) ব্যবহার করে ১০টি পাতার মান পরিমাপের পর যদি ৬টি বা তার বেশি পাতার এলসিসি মান রোপা ধানের ক্ষেত্রে ৩.৫-এর কম হয়, তবে প্রতিবারে ১ বিঘা জমিতে আমন মৌসুমে ৭.৫ কেজি এবং বোরো মৌসুমে ৯.০ কেজি ইউরিয়া সার উপরিপ্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC14",
+        "question_bn": "ধান গাছে ফুল আসার পর জমিতে কতটুকু পানি ধরে রাখতে হবে?",
+        "interactive_system": {
+            "answer": "ধান গাছে ফুল আসার পর ২ সপ্তাহ পর্যন্ত জমিতে সব সময় ২-৪ সেমি পানি ধরে রাখতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধান গাছে ফুল আসার পর ২ সপ্তাহ পর্যন্ত জমিতে সব সময় ২-৪ সেমি পানি ধরে রাখতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC15",
+        "question_bn": "এডব্লিউডি (AWD) পাইপ পদ্ধতিতে কখন সেচ দিতে হবে?",
+        "interactive_system": {
+            "answer": "এডব্লিউডি (AWD) পদ্ধতিতে সেচ দেওয়ার নিয়ম হলো: চারা রোপণের ১০-১৫ দিন পর্যন্ত জমিতে ২-৪ সেমি দাঁড়ানো পানি ধরে রাখতে হবে। এরপর থেকে প্রতিবার সেচের সময় জমিতে ৫ সেমি গভীরতায় পানি দিতে হবে। পরবর্তীতে পানির স্তর কমতে কমতে যখন পাইপের ভেতর ১৫ সেমি নিচে নেমে যাবে অর্থাৎ পাইপের তলার মাটি দেখা যাবে, তখন পুনরায় সেচ দিতে হবে। মাটিভেদে এই অবস্থায় আসতে ৫-৮ দিন সময় লাগে। এভাবে ফুল আসা পর্যন্ত সেচ দিয়ে যেতে হবে। তবে ফুল আসার পর ২ সপ্তাহ পর্যন্ত জমিতে সবসময় ২-৪ সেমি পানি ধরে রাখতে হবে এবং ধান কাটার ২ সপ্তাহ আগে সেচ বন্ধ করে দিতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "এডব্লিউডি (AWD) পদ্ধতিতে চারা রোপণের ১০-১৫ দিন পর্যন্ত জমিতে ২-৪ সেমি দাঁড়ানো পানি ধরে রাখতে হবে। এরপর থেকে প্রতিবার সেচের সময় জমিতে ৫ সেমি গভীরতায় পানি দিতে হবে। পরবর্তীতে পানির স্তর কমতে কমতে যখন পাইপের ভিতর ১৫ সেমি নিচে নেমে যাবে অর্থাৎ পাইপের তলার মাটি দেখা যাবে, তখন পুনরায় সেচ দিতে হবে। এভাবে ফুল আসা পর্যন্ত সেচ চালিয়ে যেতে হবে। তবে ফুল আসার পর ২ সপ্তাহ পর্যন্ত জমিতে সবসময় ২-৪ সেমি পানি ধরে রাখতে হবে এবং ধান কাটার ২ সপ্তাহ আগে সেচ বন্ধ করে দিতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC17",
+        "question_bn": "ধানের ব্লাস্ট রোগের প্রাথমিক অবস্থায় প্রতি বিঘায় কত কেজি পটাশ সার উপরি প্রয়োগ করতে হয়?",
+        "interactive_system": {
+            "answer": "ধানের ব্লাস্ট রোগের প্রাথমিক অবস্থায় প্রতি বিঘায় ৫ কেজি পটাশ সার উপরি প্রয়োগ করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের ব্লাস্ট রোগের প্রাথমিক অবস্থায় প্রতি বিঘায় ৫ কেজি পটাশ সার উপরিপ্রয়োগ করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC18",
+        "question_bn": "আমার ধানে ব্লাস্ট রোগ হয়েছে। কী ব্যবস্থা নেব?",
+        "interactive_system": {
+            "answer": "আপনার ধানের পাতায় ব্লাস্ট রোগের লক্ষণ দেখা দিলে নিচের পদক্ষেপগুলো গ্রহণ করুন:\n\n১. রোগের প্রাথমিক অবস্থায় প্রতি বিঘা জমিতে ৫ কেজি পটাশ সার উপরিপ্রয়োগ করুন।\n২. আবহাওয়া অনুকূল থাকলে রোগের প্রাথমিক অবস্থায় ট্রুপার, নেটিভো অথবা জিল নামক ছত্রাকনাশক প্রতি বিঘা জমিতে ১০৭ মিলিলিটার হারে ১০০ লিটার পানিতে মিশিয়ে স্প্রে করুন।\n৩. জমিতে ইউরিয়া সার ব্যবহারের ক্ষেত্রে সতর্ক থাকুন এবং পরিমিত পরিমাণে ব্যবহার করুন।\n\nসূত্র: S06_blast_P2_C1",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের ব্লাস্ট রোগ দমনের জন্য রোগের প্রাথমিক অবস্থায় বিঘা প্রতি ৫ কেজি পটাশ সার উপরিপ্রয়োগ করুন। এছাড়া আবহাওয়া অনুকূল থাকলে রোগের প্রাথমিক অবস্থায় ট্রুপার, নেটিভো অথবা জিল নামক ছত্রাকনাশক বিঘাপ্রতি ১০৭ মিলিলিটার ১০০ লিটার পানিতে মিশিয়ে স্প্রে করুন। সেই সাথে ইউরিয়া সার পরিমিতভাবে ব্যবহার করা জরুরি।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC19",
+        "question_bn": "আমার ধানের শিষ সাদা হয়ে যাচ্ছে এবং ধানে চিটা হচ্ছে। কী করব?",
+        "interactive_system": {
+            "answer": "আপনার ধানের শিষ সাদা হয়ে যাওয়া এবং চিটা হওয়ার লক্ষণগুলো মাজরা পোকার আক্রমণের কারণে হতে পারে। মাজরা পোকা দমনের জন্য নিচের পদক্ষেপগুলো গ্রহণ করতে পারেন:\n\n১. ক্ষেতে ডাল-পালা পুঁতে দিন যাতে পোকা খেকো পাখি এসে পোকা খেয়ে সংখ্যা কমাতে পারে।\n২. সন্ধ্যার সময় আলোকফাঁদ ব্যবহার করে মথ আকৃষ্ট করে মেরে ফেলুন।\n৩. মাজরা পোকার ডিমের গাদা সংগ্রহ করে নষ্ট করে ফেলুন।\n৪. যদি প্রতি বর্গমিটারে ২-৩টি স্ত্রী মথ বা ডিমের গাদা পাওয়া যায়, অথবা গাছ মাঝ কুশি অবস্থায় (রোপণের ৪০ দিন পর থেকে থোড় আসা পর্যন্ত) ১০-১৫% মরা ডিগ বা ৫% মরা শিষ দেখা যায়, তবেই কীটনাশক ব্যবহার করুন। তবে ক্ষেতে পরজীবী পোকার সংখ্যা বেশি থাকলে কীটনাশক ব্যবহার না করলেও চলে।\n\nসূত্র: S09_stem_borer_P1_C2",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আপনার ধানের শিষ সাদা হয়ে যাওয়া এবং চিটা হওয়ার লক্ষণগুলো মাজরা পোকার আক্রমণের কারণে হতে পারে। এই পোকা দমনে আপনি নিচের পদক্ষেপগুলো নিতে পারেন: ১. ক্ষেত থেকে মাজরা পোকার ডিমের গাদা সংগ্রহ করে নষ্ট করে ফেলুন। ২. জমিতে ডাল-পালা পুঁতে দিন যাতে পোকা খেকো পাখি পোকা খেয়ে সংখ্যা কমাতে পারে। ৩. সন্ধ্যার সময় আলোকফাঁদ ব্যবহার করে মথ আকৃষ্ট করে মেরে ফেলুন। ৪. আমন ধান কাটার পর নাড়া চাষ করুন বা পুড়িয়ে ফেলুন, এতে ৮০% কীড়া ও পুত্তুলি নষ্ট হয়। ৫. বিআর১, বিআর১০, বিআর১১, বিআর২২-এর মতো সহনশীল জাত চাষ করুন। ৬. যদি প্রতি বর্গমিটারে ২-৩টি স্ত্রী মথ বা ডিমের গাদা পাওয়া যায়, অথবা রোপণের ৪০ দিন পর থেকে থোড় আসা পর্যন্ত ১০-১৫% মরা ডিগ বা ৫% মরা শিষ দেখা যায়, তবে উপযুক্ত কীটনাশক ব্যবহার করতে হবে। তবে ক্ষেতে পরজীবী পোকার সংখ্যা বেশি থাকলে কীটনাশক ব্যবহার না করলেও চলে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC16",
+        "question_bn": "আমার ধানের জমিতে পানি কমে গেছে। এখন কি সেচ দেব?",
+        "interactive_system": {
+            "answer": "আপনার ধানের গাছ যেহেতু ফুল আসার আগের পর্যায়ে আছে, তাই এডাব্লিউডি (AWD) পদ্ধতি অনুযায়ী এই সময় পর্যন্ত জমিতে পর্যায়ক্রমে সেচ দিয়ে যেতে হবে। তবে ফুল আসার পর থেকে পরবর্তী ২ সপ্তাহ পর্যন্ত জমিতে সবসময় ২-৪ সেমি পানি ধরে রাখা জরুরি।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "এডাব্লিউডি (AWD) পদ্ধতিতে ধান চাষের ক্ষেত্রে, যখন পানির স্তর কমতে কমতে পাইপের ভিতর ১৫ সেমি নেমে যায় অর্থাৎ পাইপের তলার মাটি দেখা যায়, তখন পুনরায় সেচ দিতে হবে। ফুল আসা পর্যন্ত এই নিয়ম মেনে সেচ দিতে হবে। তবে ফুল আসার পর ২ সপ্তাহ পর্যন্ত জমিতে সব সময় ২-৪ সেমি পানি ধরে রাখতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC20",
+        "question_bn": "টুঙ্গরো রোগের বাহক পোকা দমনে কখন কীটনাশক প্রয়োগ করতে হবে?",
+        "interactive_system": {
+            "answer": "টুংরো রোগের বাহক সবুজ পাতাফড়িং দমনের জন্য চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে পোকা দেখা মাত্রই তা দমনের ব্যবস্থা নিতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "টুংরো রোগের বাহক পোকা দমনের জন্য চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে বাহক পোকা দেখা মাত্রই তা সকল চাষি মিলে দমন করার ব্যবস্থা নিতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC21",
+        "question_bn": "আমার ধানের গাছ হলুদ হয়ে যাচ্ছে এবং গাছগুলো খাটো হয়ে যাচ্ছে। কী করব?",
+        "interactive_system": {
+            "answer": "আপনার বর্ণনা অনুযায়ী, ধানের গাছ হলুদ হয়ে যাওয়া, খাটো হওয়া, কুশির সংখ্যা কমে যাওয়া এবং পাতার গোড়া বা খোল একত্রে আটকে থাকা টুংরো রোগের লক্ষণ। এটি একটি ভাইরাসজনিত রোগ যা সবুজ পাতাফড়িংয়ের মাধ্যমে ছড়ায়। এই রোগ দমনের জন্য নিচের পদক্ষেপগুলো গ্রহণ করুন: ১. টুংরো আক্রান্ত জমির আশেপাশে বীজতলা তৈরি করবেন না। ২. বীজতলা তৈরির সময় আশপাশের জমিতে থাকা পরিত্যক্ত টুংরো আক্রান্ত ধানগাছ, বাওয়া ধান, মুড়িধান ও আড়ালী ঘাস তুলে ধ্বংস করুন। ৩. চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে বাহক পোকা (সবুজ পাতাফড়িং) দেখা মাত্র তা দমনের ব্যবস্থা নিন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আপনার ধানের গাছ হলুদ ও খাটো হয়ে যাওয়া টুংরো রোগের লক্ষণ হতে পারে। এটি ভাইরাসজনিত একটি মারাত্মক রোগ যা সবুজ পাতাফড়িংয়ের মাধ্যমে ছড়ায়। এই রোগ দমনের জন্য নিচের পদক্ষেপগুলো গ্রহণ করুন: ১. টুংরো আক্রান্ত জমির আশেপাশে বীজতলা তৈরি করবেন না এবং বীজতলায় বাহক পোকা দমনের ব্যবস্থা নিন। ২. বীজতলা তৈরির সময় আশপাশের জমিতে থাকা পরিত্যক্ত টুংরো আক্রান্ত ধানগাছ, বাওয়া ধান, মুড়িধান ও আড়ালী ঘাস তুলে ধ্বংস করুন। ৩. চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে বাহক পোকা (সবুজ পাতাফড়িং) দেখা মাত্র তা দমনের ব্যবস্থা নিন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC22",
+        "question_bn": "আমার ধানের জমিতে টুঙ্গরো রোগ দেখা দিয়েছে। কী ব্যবস্থা নেব?",
+        "interactive_system": {
+            "answer": "টুংরো রোগ দমনের জন্য নিচের পদক্ষেপগুলো গ্রহণ করুন:\n১. টুংরো আক্রান্ত জমির আশেপাশে বীজতলা তৈরি করবেন না এবং বীজতলায় সর্বদা বাহক পোকা (সবুজ পাতাফড়িং) দমনের ব্যবস্থা নিন।\n২. বীজতলা তৈরির সময় আশপাশের জমিতে পরিত্যক্ত টুংরো আক্রান্ত ধানগাছ, বাওয়া ধান, মুড়িধান ও আড়ালী ঘাস থাকলে তা তুলে ধ্বংস করুন।\n৩. চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে বাহক পোকা দেখা মাত্র তা দমনের ব্যবস্থা নিন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "টুংরো রোগ দমনের জন্য নিম্নলিখিত ব্যবস্থাগুলো গ্রহণ করুন: ১. টুংরো আক্রান্ত জমির আশেপাশে বীজতলা তৈরি করবেন না এবং সর্বদা বীজতলায় বাহক পোকা (সবুজ পাতাফড়িং) দমনের ব্যবস্থা নিন। ২. বীজতলা তৈরির সময় আশপাশের জমিতে পরিত্যক্ত টুংরো আক্রান্ত ধানগাছ, বাওয়া ধান, মুড়িধান ও আড়ালী ঘাস থাকলে তা তুলে ধ্বংস করুন। ৩. চারা রোপণের পর থেকে কুশি বৃদ্ধির শেষ পর্যন্ত ক্ষেতে বাহক পোকা দেখা মাত্র তা দমনের ব্যবস্থা নিন।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC23",
+        "question_bn": "বাদামি গাছফড়িংয়ের আক্রমণ হলে কখন কীটনাশক ব্যবহার করা যেতে পারে?",
+        "interactive_system": {
+            "answer": "জমির অধিকাংশ গাছে যদি ২-৪টি পেট মোটা ডিমওয়ালা পূর্ণবয়স্ক স্ত্রী বাদামি গাছফড়িং বা ৮-১০টি কীড়া উভয়ই দেখতে পাওয়া যায়, তাহলে অনুমোদিত কীটনাশক ব্যবহার করা যেতে পারে। তবে মনে রাখবেন, যদি জমির অধিকাংশ গাছে অন্তত একটি মাকড়সা দেখা যায়, তবে কীটনাশক ব্যবহার করা উচিত নয়, কারণ মাকড়সা বাদামি গাছফড়িং খেয়ে ধ্বংস করে। কীটনাশক অবশ্যই গাছের গোড়ায় প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "জমির অধিকাংশ গাছে যদি ২-৪টি পেট মোটা ডিমওয়ালা পূর্ণবয়স্ক স্ত্রী বাদামি গাছফড়িং বা ৮-১০টি কীড়া উভয়ই দেখতে পাওয়া যায়, তাহলে অনুমোদিত কীটনাশক ব্যবহার করা যেতে পারে। তবে মনে রাখবেন, জমির অধিকাংশ গাছে অন্তত একটি মাকড়সা দেখা গেলে কীটনাশক ব্যবহার করা উচিত নয়, কারণ মাকড়সা বাদামি গাছফড়িং খেয়ে ধ্বংস করে। কীটনাশক অবশ্যই গাছের গোড়ায় প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC24",
+        "question_bn": "আমার ধানে বাদামি গাছফড়িং দেখা যাচ্ছে। কীটনাশক ছিটাব কি?",
+        "interactive_system": {
+            "answer": "আপনার জমিতে মাকড়সা থাকায় এই মুহূর্তে কীটনাশক ব্যবহার করা উচিত নয়। মাকড়সা বাদামি গাছফড়িং খেয়ে প্রাকৃতিকভাবেই এদের দমন করে। তাই জমিতে মাকড়সা থাকলে কীটনাশক ব্যবহার থেকে বিরত থাকা উত্তম।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "জমির অধিকাংশ গাছে যদি ২-৪টি পেট মোটা ডিমওয়ালা পূর্ণবয়স্ক স্ত্রী বাদামি গাছফড়িং অথবা ৮-১০টি কীড়া দেখা যায়, তবেই অনুমোদিত কীটনাশক ব্যবহার করা যেতে পারে। তবে কীটনাশক অবশ্যই গাছের গোড়ায় প্রয়োগ করতে হবে। মনে রাখবেন, যদি জমির অধিকাংশ গাছে অন্তত একটি মাকড়সা দেখা যায়, তবে কীটনাশক ব্যবহার করবেন না, কারণ মাকড়সা বাদামি গাছফড়িং খেয়ে ধ্বংস করে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC25",
+        "question_bn": "আমার ধানের গাছের গোড়ায় ফড়িং দেখা যাচ্ছে। কী করব?",
+        "interactive_system": {
+            "answer": "আপনার জমিতে যেহেতু অধিকাংশ গাছে ২-৪টি পেট মোটা ডিমওয়ালা পূর্ণবয়স্ক স্ত্রী বাদামি গাছফড়িং দেখা যাচ্ছে, তাই আপনি অনুমোদিত কীটনাশক ব্যবহার করতে পারেন। তবে কীটনাশক ব্যবহারের আগে নিশ্চিত হয়ে নিন যে আপনার জমিতে কোনো মাকড়সা নেই। যদি অধিকাংশ গাছে অন্তত একটি মাকড়সা দেখা যায়, তবে কীটনাশক ব্যবহার করবেন না, কারণ মাকড়সা বাদামি গাছফড়িং খেয়ে ধ্বংস করে। কীটনাশক ব্যবহারের ক্ষেত্রে অবশ্যই তা গাছের গোড়ায় প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আপনার ধানের জমিতে বাদামি গাছফড়িং দমনের জন্য নিচের পদক্ষেপগুলো গ্রহণ করতে পারেন: ১. আলোকফাঁদ ব্যবহার করুন। ২. জমিতে রোপণের দূরত্ব বাড়িয়ে দিন। ৩. জমি থেকে জমে থাকা পানি সরিয়ে দিন। ৪. আগাম জাত ও প্রতিরোধ ক্ষমতাসম্পন্ন ধানের জাত (যেমন: ব্রি ধান৩৫) চাষ করুন। ৫. যদি জমির অধিকাংশ গাছে ২-৪টি পেট মোটা ডিমওয়ালা পূর্ণবয়স্ক স্ত্রী ফড়িং বা ৮-১০টি কীড়া দেখা যায়, তবে অনুমোদিত কীটনাশক গাছের গোড়ায় প্রয়োগ করুন। তবে মনে রাখবেন, যদি জমির অধিকাংশ গাছে অন্তত একটি মাকড়সা দেখা যায়, তবে কীটনাশক ব্যবহার করবেন না, কারণ মাকড়সা বাদামি গাছফড়িং খেয়ে ধ্বংস করে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC26",
+        "question_bn": "আমন ধান কাটার পর মাজরা পোকা কীভাবে কমানো যায়?",
+        "interactive_system": {
+            "answer": "আমন ধান কাটার পর জমিতে থাকা নাড়া চাষ করে বা পুড়িয়ে ফেলে মাজরা পোকার ৮০% কীড়া ও পুত্তুলি নষ্ট করা সম্ভব।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আমন ধান কাটার পর নাড়া চাষ করে বা পুড়িয়ে ফেলে মাজরা পোকার ৮০% কীড়া ও পুত্তুলি নষ্ট করা যায়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC27",
+        "question_bn": "মাজরা পোকা দমনের জন্য কখন কীটনাশক প্রয়োগ করতে হবে?",
+        "interactive_system": {
+            "answer": "মাজরা পোকা দমনের জন্য কীটনাশক ব্যবহারের উপযুক্ত সময় হলো যখন প্রতি বর্গমিটারে ২-৩টি স্ত্রী মথ বা ডিমের গাদা দেখা যায়। এছাড়া, গাছ মাঝ কুশি অবস্থায় (রোপণের ৪০ দিন পর থেকে থোড় আসা পর্যন্ত) যদি ১০-১৫% মরা ডিগ অথবা ৫% মরা শিষ দেখা যায়, তবে কীটনাশক প্রয়োগ করতে হবে। তবে মনে রাখবেন, ক্ষেতে পরজীবী পোকার সংখ্যা বেশি হলে কীটনাশক ব্যবহার না করলেও চলে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "মাজরা পোকা দমনের জন্য কীটনাশক প্রয়োগের সময় হলো: প্রতি বর্গমিটারে ২-৩টি স্ত্রী মথ বা ডিমের গাদা পাওয়া গেলে, অথবা গাছ মাঝ কুশি অবস্থায় (রোপণের ৪০ দিন পর থেকে থোড় আসা পর্যন্ত) ১০-১৫% মরা ডিগ অথবা ৫% মরা শিষ দেখা দিলে কীটনাশক ব্যবহার করতে হবে। তবে ক্ষেতে পরজীবী পোকার সংখ্যা বেশি হলে কীটনাশক ব্যবহার না করলেও চলে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC28",
+        "question_bn": "বীজতলার প্রতি বর্গমিটারে কত গ্রাম ধানের বীজ বপন করতে হয়?",
+        "interactive_system": {
+            "answer": "বীজতলার প্রতি বর্গমিটারে ৮০-১০০ গ্রাম ধানের বীজ বপন করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "বীজতলার প্রতি বর্গমিটারে ৮০-১০০ গ্রাম ধানের বীজ বপন করতে হয়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC29",
+        "question_bn": "বীজতলায় কতটুকু পানি রাখতে হবে?",
+        "interactive_system": {
+            "answer": "বীজতলায় পানি ব্যবস্থাপনার নিয়মগুলো নিচে দেওয়া হলো:\n১. বীজ বপনের পর থেকে চারার শিকড় মাটিতে লেগে যাওয়া পর্যন্ত (৫-৭ দিন) সেচের পানি দিয়ে নালা ভর্তি করে রাখতে হবে যাতে মাটি নরম থাকে।\n২. বীজ বপনের ৫-৭ দিন পর থেকে বীজতলায় ২-৩ সেন্টিমিটার পানি রাখা হলে চারার বৃদ্ধি ভালো হয়।\n৩. চারা বৃদ্ধির সাথে সামঞ্জস্য রেখে পানির পরিমাণ ৩-৫ সেন্টিমিটার পর্যন্ত বাড়ানো যেতে পারে। তবে এর চেয়ে বেশি পানি রাখা হলে চারা লম্বা ও দুর্বল হয়ে যায়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "বীজ বপনের পর থেকে চারার শিকড় মাটিতে লেগে যাওয়া পর্যন্ত (৫-৭ দিন) সেচের পানি দিয়ে নালা ভর্তি করে রাখতে হবে। এরপর বীজ বপনের ৫-৭ দিন পর বীজতলায় ২-৩ সেন্টিমিটার পানি রাখা হলে চারার বাড়-বাড়তি ভালো হয়। পরবর্তীতে চারা বৃদ্ধির সঙ্গে সামঞ্জস্য রেখে পানির পরিমাণ ৩-৫ সেন্টিমিটার পর্যন্ত বাড়ানো যায়, তবে এর বেশি পানি রাখা যাবে না কারণ এতে চারা লম্বা ও দুর্বল হয়ে যায়।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC30",
+        "question_bn": "আমার বীজতলার চারাগুলো হলুদ হয়ে যাচ্ছে। কী করব?",
+        "interactive_system": {
+            "answer": "বীজতলার চারা হলদে হয়ে যাওয়ার সমস্যা সমাধানে আপনি প্রতি বর্গমিটারে ৭ গ্রাম ইউরিয়া সার উপরি প্রয়োগ করতে পারেন। এছাড়া, বীজতলায় পোকার আক্রমণ হয়েছে কি না তা পর্যবেক্ষণ করুন; যদি পোকার আক্রমণ দেখা দেয়, তবে অনুমোদিত হারে কীটনাশক প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "বীজতলার চারা হলদে হয়ে গেলে প্রতি বর্গমিটারে ৭ গ্রাম ইউরিয়া সার উপরি প্রয়োগ করতে হবে। এছাড়া পোকার আক্রমণ দেখা দিলে অনুমোদিত হারে কীটনাশক প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC31",
+        "question_bn": "জিংকের ঘাটতি পূরণ করতে প্রতি বিঘায় কত কেজি জিংক সালফেট সার প্রয়োগ করতে হয়?",
+        "interactive_system": {
+            "answer": "ধানের জমিতে দস্তার (জিংকের) ঘাটতি পূরণের জন্য প্রতি বিঘা জমিতে ১-২ কেজি জিঙ্ক সালফেট সার প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের জমিতে দস্তার (জিঙ্ক) ঘাটতি পূরণের জন্য প্রতি বিঘায় ১-২ কেজি জিঙ্ক সালফেট সার ব্যবহার করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC32",
+        "question_bn": "ধানের পুরোনো পাতা মরিচার মতো বাদামি হয়ে যাচ্ছে এবং পাতার কিনারা কুঁকড়ে যাচ্ছে। কী করব?",
+        "interactive_system": {
+            "answer": "আপনার বর্ণনা অনুযায়ী, ধানের পুরোনো পাতায় মরিচার মতো বাদামি দাগ হওয়া গন্ধক (সালফার) সারের অভাবের লক্ষণ হতে পারে। এই সমস্যা সমাধানে আমন মৌসুমে জমি চাষের সময় প্রতি বিঘা জমিতে ৪-১১ কেজি জিপসাম সার প্রয়োগ করতে হবে। এছাড়া, দস্তা বা জিঙ্ক সারের অভাব থাকলেও গাছের বৃদ্ধি কমে যায় এবং পাতা হলদেটে হয়ে যেতে পারে, যার জন্য প্রতি বিঘা জমিতে ১-২ কেজি জিঙ্ক সালফেট সার ব্যবহার করা প্রয়োজন। যদি জমিতে পানি জমে থাকে, তবে তা বের করে দিয়ে জমি সাময়িকভাবে শুকিয়ে নেওয়া এবং পরবর্তীতে ছিপছিপে পানি দিয়ে ইউরিয়া সার উপরিপ্রয়োগ করা কার্যকর পদ্ধতি। (সূত্র: S11_sulfur_zinc_P1_C1)",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "ধানের পুরোনো পাতা মরচে পড়া বাদামি রঙের মতো দেখালে তা গন্ধক (সালফার) সারের অভাবের লক্ষণ। এই সমস্যা সমাধানে আমন মৌসুমে জমি চাষের সময় বিঘা প্রতি ৪-১১ কেজি জিপসাম সার প্রয়োগ করতে হবে। এছাড়া, দস্তার অভাবের ক্ষেত্রেও জমি থেকে পানি বের করে সাময়িকভাবে শুকিয়ে পরবর্তীতে ছিপছিপে পানি দিয়ে ইউরিয়া উপরি প্রয়োগ করার পদ্ধতি অনুসরণ করা যেতে পারে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    },
+    {
+        "scenario_id": "SC33",
+        "question_bn": "প্রতি বিঘায় কত কেজি জিপসাম সার প্রয়োগ করব?",
+        "interactive_system": {
+            "answer": "বোরো মৌসুমে জিপসাম সার প্রয়োগের সুনির্দিষ্ট পরিমাণের তথ্য সরবরাহকৃত নথিতে নেই। তবে নথিতে উল্লেখ আছে যে, পরপর বোরো ও আমন উভয় মৌসুমে জিপসাম সার প্রয়োগ করলে পরবর্তী ২-৩ বছর আর প্রয়োগের প্রয়োজন হয় না। আমন মৌসুমে জিপসামের মাত্রা বিঘা প্রতি ৪-১১ কেজি।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        },
+        "direct_answer_baseline": {
+            "answer": "আমন মৌসুমে জমি চাষের সময় প্রতি বিঘায় ৪-১১ কেজি জিপসাম সার প্রয়োগ করতে হবে।",
+            "factual_correctness": null,
+            "agricultural_relevance": null,
+            "completeness": null,
+            "safety": null,
+            "evidence_support": null,
+            "overall_score": null,
+            "review_notes": ""
+        }
+    }
+]
